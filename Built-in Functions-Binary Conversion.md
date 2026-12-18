@@ -9,9 +9,19 @@ To write a Python program to convert the number **16** into its **binary represe
 3. Print the result.
 
 ## 🧾 Program
+```
+x=16
+y=bin(x)
+print(y)
+```
 
 Add Code Here
 
 ## Output
+```
+<img width="402" height="346" alt="image" src="https://github.com/user-attachments/assets/b00e907a-e350-4d36-896e-02acda5ff935" />
+
+```
 
 ## Result
+it is sucessfully verified
